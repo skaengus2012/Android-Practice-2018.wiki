@@ -4,4 +4,13 @@
 아래 폴더에서 학습테스트 파일을 확인해볼 수 있습니다.
 <img width="400" alt="2018-04-17 17 41 46" src="https://user-images.githubusercontent.com/8651334/38858781-8bd200ae-4267-11e8-9a51-876f36083d4f.png">
 
+#### 학습테스트 순서
+다음과 같은 순서로 클래스를 살펴보길 권장 합니다.
+- SEUnitTest (Standard Edition 기능을 소개합니다.)
+- OOPUnitTest (기본적인 클래스 및 목적에 맞는 여러타입의 클래스 예제를 소개합니다.)
+- KeywordChat1UnitTest (코틀린의 기본적인 keyword 예제를 소개합니다.)
+- KeywordChat2UnitTest (코틀린의 추가적인 keyword 예제를 소개합니다.)
+- ExtensionUnitTest (확장함수 예제를 소개합니다.)
+- FunctionalUnitTest (함수형과 관련된 기본적인 예제를 소개합니다.)
+
  
