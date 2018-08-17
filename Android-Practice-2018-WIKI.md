@@ -34,8 +34,17 @@
 
 #### 폴더 위치
 기본적으로 하위 폴더의 학습 테스트를 제공하고 있으며, 뷰와 관련된 예제는 ReactiveX 태그가 붙은 이슈 번호 패키지를 참고하길 바랍니다.
+<img width="329" alt="2018-08-17 15 22 21" src="https://user-images.githubusercontent.com/8651334/44250916-649e6700-a231-11e8-895f-067776a92572.png">
 
-
+#### 학습 테스트에서 제공하는 기능들
+- Kotlin 에서의 람다 이점 (SimpleReactiveXUnitTest.kt)
+- Hot Observable 테스트 (HotObservableUnitTest.kt)
+- 데이터 흐름을 이용한 조건 연산자 관련 테스트 (ConditionExecutionUnitTest.kt)
+- 샘플링 컨트롤 관련 테스트 (StreamControlUnitTest.kt)
+- 데이터 흐름 변경 테스트 (ConvertExecutionUnitTest.kt)
+- RxJava 데이터 상황에 대한 콜백 관련 테스트 (EventUnitTest.kt)
+- Bus -> Publisher-Subscribe 패턴 (NxBusUnitText.kt)
+- 기타 유틸 성 유닛 테스트 (EtcReactiveXUnitTest.kt)
 
 
 
