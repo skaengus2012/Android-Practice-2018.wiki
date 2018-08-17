@@ -21,7 +21,7 @@
 
 #### 폴더 위치 및 스크린 샷
 아래 폴더의 내용과 스크린샷의 기능을 확인해보길 바랍니다.
-<img width="400" alt="2018-04-17 17 41 46" src="https://user-images.githubusercontent.com/8651334/44250642-19d01f80-a230-11e8-9371-a093b42c6a5f.png">
+<img width="800" alt="2018-04-17 17 41 46" src="https://user-images.githubusercontent.com/8651334/44250642-19d01f80-a230-11e8-9371-a093b42c6a5f.png">
 
 #### 사용 컴포넌트 열람
 - Room
