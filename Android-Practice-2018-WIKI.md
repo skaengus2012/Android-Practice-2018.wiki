@@ -46,6 +46,17 @@
 - Bus -> Publisher-Subscribe 패턴 (NxBusUnitText.kt)
 - 기타 유틸 성 유닛 테스트 (EtcReactiveXUnitTest.kt)
 
+## Dagger2 에 대한 예제 
+### Dagger2 를 이용한 일반 객체 및 안드로이드 컴포넌트의 DI/AOC 를 다룹니다.
+
+#### 학습 테스트 순서
+다음과 같은 순서로 확인하길 권장합니다.
+- DaggerChapter1Test (기본적인 Dagger component[Inject,Component,Module,Provide] 의 사용예시를 살펴봅니다.)
+- DaggerChapter2Test (Subcomponent 및 Binds, MultiBinding 에 대한 예시를 살펴봅니다.)<br/>
+위 내용은 테스트 패키지에 첨부되었습니다.
+<img width="219" alt="2018-09-28 01 00 11" src="https://user-images.githubusercontent.com/8651334/46158954-01850300-c2ba-11e8-9dba-35c6c76c7b59.png">
+
+
 
 
 
