@@ -53,12 +53,12 @@
 다음과 같은 순서로 확인하길 권장합니다.
 - DaggerChapter1Test (기본적인 Dagger component[Inject,Component,Module,Provide] 의 사용예시를 살펴봅니다.)
 - DaggerChapter2Test (Subcomponent 및 Binds, MultiBinding 에 대한 예시를 살펴봅니다.)<br/>
-위 내용은 테스트 패키지에 첨부되었습니다.
+위 내용은 아래의 테스트 패키지에 첨부되었습니다.<br/>
 <img width="219" alt="2018-09-28 01 00 11" src="https://user-images.githubusercontent.com/8651334/46158954-01850300-c2ba-11e8-9dba-35c6c76c7b59.png"><br/>
 - AndroidInject 예시 <br/>
-(AppComponent, PracticeApplication, DaggerTestActivity 를 시작으로 살펴봐야 합니다.)
+(<strong>AppComponent, PracticeApplication, DaggerTestActivity</strong>를 시작으로 살펴봐야 합니다.)
 - 보다 편의성을 가진 ContributeAndroidInjector 를 사용한 AndroidInject 예시 <br/>
-(ContributeAppComponent, PracticeApplication, InjectorModule 를 시작으로 살펴봐야 합니다.)
+(<strong>ContributeAppComponent, PracticeApplication, InjectorModule</strong> 를 시작으로 살펴봐야 합니다.)
 
 
 
